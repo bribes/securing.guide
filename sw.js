@@ -1,4 +1,4 @@
-const CACHE_NAME = 'securing.guide-v1.2';
+const CACHE_NAME = 'securing.guide-v1.3';
 
 self.addEventListener('install', (event) => {
     self.skipWaiting(); // Make this SW activate immediately
@@ -19,6 +19,7 @@ self.addEventListener('install', (event) => {
             '/playstation',
             '/steam',
             '/steam-id',
+            '/gmail',
             '/js/generate.js',
             '/js/steamid.js',
             '/guides/discord.js',
@@ -33,6 +34,7 @@ self.addEventListener('install', (event) => {
             '/guides/valorant.js',
             '/guides/instagram.js',
             '/guides/playstation.js',
+            '/guides/gmail.js',
             'https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.11.8/umd/popper.min.js',
             'https://cdnjs.cloudflare.com/ajax/libs/tippy.js/6.3.7/tippy.umd.min.js',
             'https://totp.codes/js/rolling-number.js'

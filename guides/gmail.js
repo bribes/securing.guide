@@ -22,7 +22,7 @@ window.steps = [
     },
     {
         "points": [
-            "If they don't match, ask seller to remove",
+            "If not matching, ask seller to remove",
             "Create a new payment profile",
             "Choose the same region as your parent"
         ]
