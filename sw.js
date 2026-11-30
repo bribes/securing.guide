@@ -1,4 +1,4 @@
-const CACHE_NAME = 'securing.guide-v1.1';
+const CACHE_NAME = 'securing.guide-v1.2';
 
 self.addEventListener('install', (event) => {
     self.skipWaiting(); // Make this SW activate immediately
